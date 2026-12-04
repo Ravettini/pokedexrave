@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:id="@+id/header"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nueva alarma"
+            android:textColor="@color/accent"
+            android:textSize="28sp"
+            android:textStyle="bold" />
+
+        <TimePicker
+            android:id="@+id/picker"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:timePickerMode="spinner" />
+
+        <EditText
+            android:id="@+id/label"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nombre (opcional): ej. Facultad"
+            android:inputType="textCapSentences"
+            android:maxLength="40"
+            android:textColor="@color/text"
+            android:textColorHint="@color/text_dim" />
+
+        <TextView
+            style="@style/SectionTitle"
+            android:text="Repetir" />
+
+        <LinearLayout
+            android:id="@+id/days"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal" />
+
+        <TextView
+            android:id="@+id/daysHint"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:textColor="@color/text_dim"
+            android:textSize="13sp" />
+
+        <TextView
+            style="@style/SectionTitle"
+            android:text="Desafío para apagarla" />
+
+        <RadioGroup
+            android:id="@+id/challenge"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <RadioButton android:id="@+id/chMath" style="@style/Radio" android:text="🧮  Cuenta matemática" />
+            <RadioButton android:id="@+id/chOrder" style="@style/Radio" android:text="🔢  Tocar los números en orden" />
+            <RadioButton android:id="@+id/chMemory" style="@style/Radio" android:text="🧠  Memoria (repetir la secuencia)" />
+            <RadioButton android:id="@+id/chRandom" style="@style/Radio" android:text="🎲  Aleatorio (cualquiera de los tres)" />
+        </RadioGroup>
+
+        <TextView
+            style="@style/SectionTitle"
+            android:text="Dificultad" />
+
+        <RadioGroup
+            android:id="@+id/difficulty"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <RadioButton android:id="@+id/dEasy" style="@style/RadioH" android:text="Fácil" />
+            <RadioButton android:id="@+id/dMed" style="@style/RadioH" android:text="Media" />
+            <RadioButton android:id="@+id/dHard" style="@style/RadioH" android:text="Difícil" />
+        </RadioGroup>
+
+        <TextView
+            style="@style/SectionTitle"
+            android:text="Cantidad de desafíos seguidos" />
+
+        <RadioGroup
+            android:id="@+id/count"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <RadioButton android:id="@+id/c1" style="@style/RadioH" android:text="1" />
+            <RadioButton android:id="@+id/c2" style="@style/RadioH" android:text="2" />
+            <RadioButton android:id="@+id/c3" style="@style/RadioH" android:text="3" />
+            <RadioButton android:id="@+id/c4" style="@style/RadioH" android:text="4" />
+            <RadioButton android:id="@+id/c5" style="@style/RadioH" android:text="5" />
+        </RadioGroup>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/test"
+                android:layout_width="0dp"
+                android:layout_height="60dp"
+                android:layout_marginEnd="10dp"
+                android:layout_weight="1"
+                android:background="@drawable/key_bg"
+                android:text="▶ Probar ahora"
+                android:textAllCaps="false"
+                android:textColor="@color/text"
+                android:textSize="16sp" />
+
+            <Button
+                android:id="@+id/save"
+                android:layout_width="0dp"
+                android:layout_height="60dp"
+                android:layout_weight="1"
+                android:background="@drawable/accent_btn"
+                android:text="Guardar"
+                android:textAllCaps="false"
+                android:textColor="#1A1200"
+                android:textSize="17sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/delete"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="10dp"
+            android:background="@android:color/transparent"
+            android:text="Eliminar alarma"
+            android:textAllCaps="false"
+            android:textColor="@color/bad"
+            android:textSize="15sp" />
+    </LinearLayout>
+</ScrollView>

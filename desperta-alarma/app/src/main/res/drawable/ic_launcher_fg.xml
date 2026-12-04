@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- campanas -->
+    <path android:fillColor="#FFB300" android:pathData="M28,40 a10,10 0 0,1 16,-12 z" />
+    <path android:fillColor="#FFB300" android:pathData="M80,40 a10,10 0 0,0 -16,-12 z" />
+    <!-- patas -->
+    <path android:fillColor="#FFB300" android:pathData="M36,74 l4,3 -6,8 -4,-3 z" />
+    <path android:fillColor="#FFB300" android:pathData="M72,74 l-4,3 6,8 4,-3 z" />
+    <!-- aro -->
+    <path android:fillColor="#FFB300" android:pathData="M30,56 a24,24 0 1,0 48,0 a24,24 0 1,0 -48,0 z" />
+    <!-- cara -->
+    <path android:fillColor="#0F1220" android:pathData="M35,56 a19,19 0 1,0 38,0 a19,19 0 1,0 -38,0 z" />
+    <!-- + -->
+    <path android:fillColor="#FFFFFF" android:pathData="M48.5,47.5 h4 v-4 h3 v4 h4 v3 h-4 v4 h-3 v-4 h-4 z" />
+    <!-- = -->
+    <path android:fillColor="#FFB300" android:pathData="M48,61 h12 v3 h-12 z M48,66 h12 v3 h-12 z" />
+</vector>
